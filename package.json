@@ -23,7 +23,7 @@
     "nodemon": "^3.1.15",
     "redux-devtools-extension": "^2.13.9",
     "style-loader": "^4.0.0",
-    "webpack": "^5.114.4",
+    "webpack": "^5.114.5",
     "webpack-cli": "^8.0.0"
   },
   "dependencies": {
